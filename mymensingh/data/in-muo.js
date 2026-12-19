@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:muo"]={"muotasim":[1570288],"muoakin":[1732090]};

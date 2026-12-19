@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:miu"]={"miuson":[256905],"miu":[552077,200217],"miub":[972768],"miudin":[1103436,237143]};

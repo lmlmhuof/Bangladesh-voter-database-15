@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:roi"]={"rois":[448117,246294,775659,15395,356039],"roisodin":[1308622],"roij":[3092936]};

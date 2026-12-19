@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nef"]={"nefola":[2672455],"nefajul":[2784095]};

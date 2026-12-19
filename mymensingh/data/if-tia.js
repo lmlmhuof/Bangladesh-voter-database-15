@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tia"]={"tiaem":[3331858,43645,149,10]};

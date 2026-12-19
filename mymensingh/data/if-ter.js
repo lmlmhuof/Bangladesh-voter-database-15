@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ter"]={"teramohon":[309439],"tera":[309457,107,19503,112,2374809],"teru":[516159,3058363],"terap":[1375348],"teraj":[1976125],"terab":[3655449]};

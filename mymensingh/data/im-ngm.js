@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngm"]={"ngmin":[84730,34900,7,358,598,9734,236143,96799,1686219],"ngmil":[128725],"ngminoja":[329370]};

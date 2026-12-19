@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ort"]={"ortuj":[4951,22,169,938,3,2,16,78687],"ortoj":[5138,933,13]};

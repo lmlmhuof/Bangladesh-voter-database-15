@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:koi"]={"koirun":[685414,1355634],"koitorun":[1094935],"koitun":[1811121]};

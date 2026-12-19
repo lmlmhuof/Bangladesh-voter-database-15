@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:obr"]={"obrot":[147942,171737],"obroy":[1502286]};

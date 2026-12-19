@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gat"]={"gata":[1320241,2,28],"gatar":[1383488],"gate":[1737675]};

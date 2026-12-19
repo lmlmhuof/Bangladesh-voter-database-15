@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kep"]={"kepa":[380096,116310,751909,671497],"kependr":[701011],"kepon":[921664],"kep":[946799],"kepatul":[1124481],"kepayet":[1795067]};

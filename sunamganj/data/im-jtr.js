@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jtr"]={"jtrik":[571454],"jtrif":[608667]};

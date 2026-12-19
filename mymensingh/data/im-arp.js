@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:arp"]={"arpona":[71317,375272,908089],"arpisa":[3589246]};

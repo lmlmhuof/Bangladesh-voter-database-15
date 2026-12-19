@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:heg"]={"hegoni":[2032871],"hegar":[3169366]};

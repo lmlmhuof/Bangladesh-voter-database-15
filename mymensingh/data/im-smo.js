@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:smo"]={"smoroni":[70816,342941],"smojing":[128968],"smojeng":[129064,4],"smori":[329674,42944],"smoti":[344836],"smoromi":[348100],"smon":[912944,1764226],"smoronika":[2222414,768],"smojola":[2869192],"smoron":[3626759]};

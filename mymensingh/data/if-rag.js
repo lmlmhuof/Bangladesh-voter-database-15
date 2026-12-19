@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rag"]={"ragindr":[70678],"ragin":[83491],"ragen":[119793],"ragu":[129068],"ragendr":[152529,160285],"ragayel":[353936],"ragobir":[951612,6424,593321],"ragubir":[954331],"ragologon":[998777],"ragosam":[2147317],"rageb":[3149664]};

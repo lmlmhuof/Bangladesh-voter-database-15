@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ide"]={"ideamin":[381398],"iden":[655676,876593,1983894]};

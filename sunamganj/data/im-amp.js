@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:amp"]={"ampiyara":[496395],"ampatun":[561616,261,4],"ampal":[1273159]};

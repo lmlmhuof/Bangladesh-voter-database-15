@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kip"]={"kipa":[230513],"kipasindhu":[2020866]};

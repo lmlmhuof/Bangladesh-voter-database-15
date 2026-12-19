@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lop"]={"lopti":[134306,572]};

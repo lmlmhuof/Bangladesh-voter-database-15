@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tag"]={"tagoda":[603482,300393],"tagodar":[947429,5111]};

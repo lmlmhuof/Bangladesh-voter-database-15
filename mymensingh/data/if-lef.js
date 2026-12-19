@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lef"]={"lefar":[2147865],"lefaj":[2194254,109068,173753,726637,131339]};

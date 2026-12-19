@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imu"]={"imu":[692603,527908,755396,916408],"imudin":[745294],"imutulah":[2130866]};

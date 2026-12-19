@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipi"]={"ipindr":[114388,1640],"iping":[256994],"ipin":[712648]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ria"]={"riaktar":[2869219]};

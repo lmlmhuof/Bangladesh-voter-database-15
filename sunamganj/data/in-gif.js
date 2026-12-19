@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gif"]={"gifotimon":[454533],"gifari":[1093745,195939,484428,3155]};

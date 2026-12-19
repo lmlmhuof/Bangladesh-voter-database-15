@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:heo"]={"heoya":[369358],"heoyanti":[370091,2544495],"heoli":[1196389,7]};

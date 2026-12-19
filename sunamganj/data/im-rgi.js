@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rgi"]={"rgit":[781519]};

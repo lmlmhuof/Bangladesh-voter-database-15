@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fid"]={"fidu":[412970],"fidok":[474570],"fidus":[504926],"fidor":[1011153,13,180,37,726170,33]};

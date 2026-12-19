@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bub"]={"bubul":[8146],"buboni":[53107,259584],"buba":[229364,2032657,17472],"buboli":[264341,1066873,360],"bubokuni":[1411375],"bubojer":[1976143],"bubeda":[2129940],"bubu":[2135716,212172],"bubiya":[2246363],"bubi":[2313660,10851],"bubon":[2479877,476],"bubular":[2954803],"bubonojan":[3034830],"buboner":[3158977],"bubir":[3533308]};

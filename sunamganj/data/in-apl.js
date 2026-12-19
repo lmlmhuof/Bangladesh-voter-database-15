@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:apl"]={"aplatun":[872559,301796,299950,350275]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pr"]={"pr":[220938,3460,8231,606,91512]};

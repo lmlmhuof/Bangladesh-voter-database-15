@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fum"]={"fumod":[195159],"fumed":[335704]};

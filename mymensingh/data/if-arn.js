@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arn"]={"arng":[131007],"arnest":[232680,92044],"arnis":[463665],"arnir":[1744600]};

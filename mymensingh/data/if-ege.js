@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ege"]={"egendr":[19157,107031,184820,15517],"egen":[327605,2724850],"egenes":[391523,309]};

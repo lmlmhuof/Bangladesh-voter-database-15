@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:faf"]={"fafor":[385060,252680,1300712]};

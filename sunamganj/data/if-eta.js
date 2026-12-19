@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eta"]={"eta":[963962,2],"etaj":[1127476,805722]};

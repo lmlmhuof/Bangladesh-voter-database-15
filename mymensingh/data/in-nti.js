@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nti"]={"ntipika":[93309],"ntipola":[219372],"ntilar":[329367],"ntija":[335492]};

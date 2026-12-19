@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:leg"]={"legoter":[58102],"legotenesa":[73451],"legoteroma":[284269]};

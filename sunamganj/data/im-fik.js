@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fik"]={"fiku":[150024,359846,100],"fikiya":[1020055,13764],"fikeson":[1352630]};

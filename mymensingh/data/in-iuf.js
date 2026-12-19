@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iuf"]={"iufat":[1270444],"iufa":[2245455]};

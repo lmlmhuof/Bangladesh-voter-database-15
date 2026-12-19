@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:peg"]={"pegombor":[170425],"pegambor":[170433,10,606,52,259]};

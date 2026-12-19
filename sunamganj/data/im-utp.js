@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utp"]={"utpoli":[1363944]};

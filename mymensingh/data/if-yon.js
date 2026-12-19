@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yon"]={"yonal":[294043,131569],"yonath":[943711]};

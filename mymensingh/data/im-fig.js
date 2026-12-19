@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fig"]={"figun":[1348203]};

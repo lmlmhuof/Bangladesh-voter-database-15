@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oln"]={"olni":[290138],"olngkar":[863449,581305,8569,2905,78,724],"olng":[1028976],"olngkor":[1677855],"olngomoyi":[2011288]};

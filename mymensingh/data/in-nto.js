@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nto"]={"ntofi":[17447,308066],"ntopali":[63119],"ntonik":[128762,199392],"ntoyel":[3499276]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eni"]={"enit":[32514,22,81,283399],"enitoson":[35345,36],"enison":[70761],"enising":[130734],"enidr":[315398],"enil":[328158,2191156],"enisot":[355894,2],"enidros":[480370],"eni":[1018302],"enitos":[2009902,583369]};

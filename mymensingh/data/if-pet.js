@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pet"]={"petik":[130850],"petrik":[132022,184583],"petu":[139331,974148],"petis":[220862,10,54],"petendr":[315032,33,76,120],"peten":[315067],"pethendr":[316817],"petun":[940520],"petur":[2044166,961734],"petorik":[2875171],"pethan":[2971750]};

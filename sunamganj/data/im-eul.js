@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eul"]={"eula":[889973,2]};

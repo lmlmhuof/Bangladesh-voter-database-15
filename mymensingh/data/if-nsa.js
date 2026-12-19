@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nsa"]={"nsal":[71077,60434,339967,1676270]};

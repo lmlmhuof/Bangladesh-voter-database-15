@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:epl"]={"eplas":[65023,708],"eplin":[68508,317],"eplison":[329392,90]};

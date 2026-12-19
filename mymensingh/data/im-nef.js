@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nef"]={"nefojan":[2403330,674129]};

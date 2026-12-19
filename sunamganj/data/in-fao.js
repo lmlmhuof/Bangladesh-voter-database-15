@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fao"]={"faojiya":[179064,281184,978650,58704,41206,116053,128101,271745],"faojiyatul":[428773],"faoyaj":[961354,577307],"faoli":[973780],"faojina":[1242244],"faoji":[1882538]};

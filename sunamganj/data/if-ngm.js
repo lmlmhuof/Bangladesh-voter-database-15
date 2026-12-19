@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngm"]={"ngmin":[451582,2915]};

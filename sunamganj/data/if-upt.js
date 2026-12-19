@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upt"]={"uptar":[360366,228907,988555,39402,113305,342535]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:efi"]={"efiya":[601898,956177,91423,242]};

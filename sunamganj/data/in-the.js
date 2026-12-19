@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:the"]={"thengbiya":[257059],"theng":[258540],"thengsuya":[451412],"thengsrang":[451571],"thengba":[453831],"thengsi":[1352950],"theka":[1798205,86895],"thengsu":[1899102],"thengsina":[1973971]};

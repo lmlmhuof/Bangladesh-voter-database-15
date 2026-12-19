@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gam"]={"gamobir":[35844],"gamej":[336448],"gamora":[482649],"gamid":[601710],"gamosta":[899588],"gami":[1090607],"games":[1622384,1509456],"gamari":[1879082,221254,1350455],"gamim":[2433889],"gamorudin":[2583075],"gamohari":[3260305],"gam":[3586078]};

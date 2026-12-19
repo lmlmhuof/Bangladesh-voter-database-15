@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bjo"]={"bjoktir":[80603],"bjopari":[899917,1495114,181405,2,256931,25146,2,730,6,6]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ete"]={"etendr":[229529,822536,1340,1822057],"etem":[1195272],"etehaf":[2028708],"etehad":[2028712,520,70]};

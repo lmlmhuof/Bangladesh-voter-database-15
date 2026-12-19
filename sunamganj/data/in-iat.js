@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iat"]={"iat":[238693],"iatul":[526175]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utm"]={"utmos":[20772],"utmod":[1818498]};

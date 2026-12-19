@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sma"]={"smal":[27804,65567,221745,2183,127499],"smaududul":[2102045]};

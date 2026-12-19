@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nuf"]={"nufor":[950109],"nufa":[978732],"nufi":[1774109]};

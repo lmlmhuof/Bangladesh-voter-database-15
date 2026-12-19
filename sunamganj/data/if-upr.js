@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upr"]={"uprendr":[671801],"uprondr":[769323]};

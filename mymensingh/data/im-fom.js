@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fom"]={"fomila":[812072,833957,1500454,146231,223090],"fomida":[1578285,501776],"fomolja":[1600352],"fomorujer":[1874436],"fomena":[3029541,114501,2010,33911],"fomerunesa":[3338208],"fomor":[3525518]};

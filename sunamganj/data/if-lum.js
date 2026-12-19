@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lum"]={"lumes":[131819,45,5,1063009],"lumenonorol":[451639]};

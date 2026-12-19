@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fes"]={"fesu":[61525,2215092],"fesuni":[412429,1209518],"fesi":[1296609],"fesar":[1296709],"fesir":[1296711],"fesiya":[1468197],"fesonder":[1755115],"fesuyara":[1772778,314244],"fesuya":[1777389],"fesura":[1779995],"fesanu":[3034812],"fesoni":[3478680]};

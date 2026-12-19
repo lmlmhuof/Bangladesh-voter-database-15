@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pip"]={"piparoson":[63600,348389],"pipul":[309641],"pipar":[333073],"piparos":[411277],"pipasoroson":[411788],"pipora":[749995],"pipolu":[1478550],"pipor":[1883787,8],"pipta":[1899106]};

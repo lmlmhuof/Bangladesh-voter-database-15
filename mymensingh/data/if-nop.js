@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nop"]={"nopti":[197988],"nopendr":[991065,1943269,229931,485739,5681],"nopahorayon":[1888754],"nop":[2618382,4,237174,525781]};

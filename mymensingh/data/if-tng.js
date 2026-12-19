@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tng"]={"tngku":[952153,1534022],"tng":[1683518,269377],"tngu":[1685269]};

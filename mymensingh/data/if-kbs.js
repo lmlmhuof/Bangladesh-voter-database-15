@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kbs"]={"kbsaroyar":[1160600]};

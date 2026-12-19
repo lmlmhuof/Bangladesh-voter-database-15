@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:okt"]={"oktur":[1365499]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asp"]={"aspiya":[456892,562807],"aspod":[1250699]};

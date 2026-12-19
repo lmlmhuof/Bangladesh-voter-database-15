@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uhi"]={"uhidulah":[70099,104576],"uhij":[242763],"uhidul":[758490,180901,538217,91,347,303],"uhindr":[1007790,105017,344832,358134],"uhirendr":[1711843],"uhidujaman":[1787250,1],"uhinonorol":[1815775]};

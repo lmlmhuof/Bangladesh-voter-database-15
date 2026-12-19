@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:akl"]={"aklimunesa":[1329203],"aklabunesa":[1329305,734],"aklabun":[1329347,14487],"aklema":[1836324]};

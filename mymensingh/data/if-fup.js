@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fup"]={"fupon":[1249054,2,692,602072],"fupur":[3560033]};

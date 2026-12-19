@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aks"]={"aksoy":[101439],"akson":[155033],"aksed":[600638],"aksod":[1545758,1248672],"aksep":[1825262],"akseb":[2001386,33539,2,4,1008568],"aksas":[2888727]};

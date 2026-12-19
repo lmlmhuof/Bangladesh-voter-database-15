@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gro"]={"grohid":[43569],"grobiyel":[127728],"grorudas":[426115],"groholad":[2213395],"groh":[2329555],"grohasarj":[3265837,432,152,896]};

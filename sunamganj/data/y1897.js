@@ -1,0 +1,1 @@
+window.__yidx=window.__yidx||{};window.__yidx["1897"]=[1106407,375998,189680,30419];

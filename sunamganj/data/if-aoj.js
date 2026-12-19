@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aoj"]={"aojoma":[272400,280,337,25],"aoj":[575530]};

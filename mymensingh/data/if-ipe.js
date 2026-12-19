@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipe"]={"ipel":[649516,235389],"ipendr":[1417918,1821172]};

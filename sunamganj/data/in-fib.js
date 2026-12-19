@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fib"]={"fibojur":[561710],"fibarun":[1232851]};

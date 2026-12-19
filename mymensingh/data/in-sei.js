@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sei"]={"seiya":[344288],"seiles":[2259523],"seili":[2337643],"seidhuri":[2506862],"seingda":[2511423]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:day"]={"dayora":[32675,927967],"dayamoni":[262804],"dayotus":[277750],"dayera":[373415],"dayomon":[468570],"dayobanu":[695271],"daya":[699541,764855],"day":[764696,487250],"dayorun":[899410],"dayona":[941012,25,570267,143463,290910],"dayarun":[986056,588047,197205],"dayeli":[1817277],"dayoful":[1955704]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tem"]={"temoni":[120937,103520,6981,813788,418,6],"temuni":[121086,16],"temun":[194293],"temi":[325719],"temoli":[355508],"temela":[653252],"temoki":[1177393],"temon":[2261288,243115]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ika"]={"ikandor":[39046,573639,927988],"ikar":[607038],"ikab":[966637,484,2,7,22,309]};

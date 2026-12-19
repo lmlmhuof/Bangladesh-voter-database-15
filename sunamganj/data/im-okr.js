@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:okr"]={"okror":[39021,604170,605732],"okrumoni":[47027,279562],"okrona":[165647],"okrur":[311245,752641,130642,249830],"okro":[491751],"okrorobala":[643195],"okriti":[645296,29],"okromoni":[1949681,45]};

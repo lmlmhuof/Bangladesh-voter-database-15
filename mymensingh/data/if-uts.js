@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uts"]={"utsas":[314796],"utsob":[991050,1816759,674,139544]};

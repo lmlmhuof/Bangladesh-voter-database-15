@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uin"]={"uinus":[318588,609259,185816],"uinis":[1243422],"uin":[1892902]};

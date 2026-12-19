@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lug"]={"lugosa":[53505],"lug":[1346045]};

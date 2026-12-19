@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:am"]={"am":[1324368,742087]};

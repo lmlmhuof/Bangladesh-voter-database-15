@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ruo"]={"ruoson":[516577,711151],"ruoyab":[980498]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hip"]={"hipon":[3457],"hipa":[17046,1067650],"hipula":[94447],"hipul":[111400,194178],"hipel":[297095],"hipojur":[636463,98742,90924],"hipendr":[642264],"hipi":[1037050]};

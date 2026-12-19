@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seg"]={"segad":[1174,623],"segot":[2726,601,24,21],"segend":[56894],"segun":[797489,203],"segen":[1095990]};

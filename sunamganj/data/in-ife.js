@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ife"]={"ifetokar":[346576,1082654,519432],"ifemnajomul":[1064671]};

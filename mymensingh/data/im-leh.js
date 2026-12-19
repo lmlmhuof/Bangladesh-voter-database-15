@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:leh"]={"leha":[118127,408858,562208,61116,1336708],"lehomi":[247208],"lehosi":[253482,57878],"lehaton":[587552],"lehatun":[639282,2],"lehena":[1210306],"lehera":[1845947],"lehaje":[2956507],"lehaji":[3010383],"lehajer":[3146371],"lehoju":[3225328],"lehaja":[3382160],"leheja":[3393025,141],"lehaj":[3455657]};

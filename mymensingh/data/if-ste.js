@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ste"]={"stenoli":[94458,5939,374],"steken":[130346],"stenoson":[132721,330069,95,29],"stekan":[1033164]};

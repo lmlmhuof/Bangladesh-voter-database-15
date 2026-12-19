@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fui"]={"fuisar":[1331065,111604,351373]};

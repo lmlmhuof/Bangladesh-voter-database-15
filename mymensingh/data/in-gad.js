@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gad"]={"gadu":[389762,582810,945826],"gadhuli":[602986,1751963],"gadimoni":[964482],"gado":[2380240],"gadol":[2476268],"gadafi":[2772527],"gadhol":[2791877],"gadom":[2802611]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gyo"]={"gyosan":[1420505]};

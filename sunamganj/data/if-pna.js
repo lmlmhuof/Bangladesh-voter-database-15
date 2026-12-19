@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pna"]={"pnath":[661139],"pnam":[1336411],"pnanokrisn":[1376913]};

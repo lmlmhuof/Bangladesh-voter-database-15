@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hag"]={"hagidok":[256047,1013,196552,770421,173,8849,741130]};

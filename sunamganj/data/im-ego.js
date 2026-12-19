@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ego"]={"egoter":[1169],"egota":[1950],"egom":[437671,473930,93323],"egoraj":[704959],"egonama":[1022549],"egorajer":[1229977],"egorajun":[1586318,134240]};

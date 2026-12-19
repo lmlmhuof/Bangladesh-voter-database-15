@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ler"]={"leriy":[124303],"lerendr":[128751],"leru":[309752,20,1612692],"lerens":[312730],"lerin":[326256],"leri":[363842],"leraj":[1288610]};

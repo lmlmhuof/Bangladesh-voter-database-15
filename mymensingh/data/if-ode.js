@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ode"]={"odes":[310952,867382,257],"odeb":[1209095],"oded":[3275656]};

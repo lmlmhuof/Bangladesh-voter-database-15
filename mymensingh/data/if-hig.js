@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hig"]={"higidok":[71185,236415],"higidi":[108200]};

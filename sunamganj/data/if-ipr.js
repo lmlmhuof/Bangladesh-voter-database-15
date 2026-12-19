@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipr"]={"iprad":[671531],"ipratulah":[1071438]};

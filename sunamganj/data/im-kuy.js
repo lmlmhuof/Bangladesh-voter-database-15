@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kuy"]={"kuyonahar":[469],"kuyeda":[2469],"kuyama":[164737],"kuyal":[347117],"kuyaj":[524658,2,399489,71213,174,125],"kuyajan":[908022],"kuyajun":[1092153],"kuyasiner":[1167905],"kuyeler":[1167931],"kuyasin":[1168006],"kuyajoful":[1769359],"kuyorun":[1805758],"kuya":[1822505]};

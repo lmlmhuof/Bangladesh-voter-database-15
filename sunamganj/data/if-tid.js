@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tid"]={"tidiel":[612004],"tidulah":[896938],"tidul":[1133388,60,312]};

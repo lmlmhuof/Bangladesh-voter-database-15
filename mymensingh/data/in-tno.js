@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tno"]={"tnomoy":[827754,2402721]};

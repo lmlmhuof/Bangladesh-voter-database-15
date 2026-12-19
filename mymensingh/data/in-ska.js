@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ska"]={"skalastika":[94675],"ska":[129921]};

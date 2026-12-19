@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:orn"]={"ornika":[32441,311191,7665],"orng":[43703],"ornita":[232288],"ornami":[307591],"ornali":[307738,423],"ornina":[314876]};

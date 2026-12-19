@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gip"]={"gipos":[140549],"gipes":[179989,26]};

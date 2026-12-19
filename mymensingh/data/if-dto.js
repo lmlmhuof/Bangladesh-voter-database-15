@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dto"]={"dtori":[923378]};

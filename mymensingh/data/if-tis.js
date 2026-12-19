@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tis"]={"tisin":[135442],"tisti":[450568],"tisu":[2119290],"tis":[2528623],"tisolam":[2615333]};

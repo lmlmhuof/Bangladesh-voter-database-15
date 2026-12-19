@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:doj"]={"dojibita":[219368],"dojahan":[370160,91490,1107180,520083,128277,257360],"doja":[1004072],"dojamel":[1655588],"doji":[2241108],"dojana":[2331529]};

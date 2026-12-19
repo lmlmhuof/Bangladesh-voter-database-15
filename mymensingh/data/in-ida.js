@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ida"]={"idab":[472161],"idan":[1010641],"ida":[2941018],"idadul":[3310884],"idas":[3366084]};

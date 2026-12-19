@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sma"]={"smaboli":[19611],"smal":[93359,225728,36550,88643]};

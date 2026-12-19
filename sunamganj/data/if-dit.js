@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dit"]={"ditanond":[86458],"ditos":[108574],"ditu":[252829,1335443,403493],"dituram":[514595],"dita":[528457],"ditibur":[539189],"ditriambor":[541714],"ditoram":[642287],"ditjasoron":[750755],"ditiram":[768686],"ditoronjon":[783297],"diti":[1129189,273164,260809],"dit":[1354879,15,9644,168438,366339]};

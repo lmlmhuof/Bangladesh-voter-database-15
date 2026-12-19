@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pla"]={"plas":[135017],"plabon":[313257,98],"plasit":[346491,79,308,696648],"plasid":[384192,79111]};

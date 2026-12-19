@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ap"]={"ap":[1997473,373452,211920]};

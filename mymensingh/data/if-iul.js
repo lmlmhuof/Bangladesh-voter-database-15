@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iul"]={"iuloson":[111716],"iuliton":[131701],"iuliyam":[316042,37545]};

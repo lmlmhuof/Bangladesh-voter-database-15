@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:soi"]={"soin":[268108],"soikot":[1412142],"soidur":[2142211],"soimodin":[2822288]};

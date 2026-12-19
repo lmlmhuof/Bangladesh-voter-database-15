@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fik"]={"fik":[38108],"fikeson":[255677,1096853,322]};

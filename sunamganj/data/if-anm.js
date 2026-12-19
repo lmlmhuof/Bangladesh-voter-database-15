@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anm"]={"anm":[80981,2,1935029,13909,82,17,44,10],"anmas":[413174],"anmor":[798382]};

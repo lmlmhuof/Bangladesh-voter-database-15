@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bug"]={"bugodar":[3406],"bugudhor":[648841],"bug":[1225738],"bugendr":[1265169,663661],"bugend":[1324023]};

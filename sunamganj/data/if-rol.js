@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rol"]={"rolson":[37312],"rolad":[150350],"rolanonath":[515724],"rolbat":[566189],"rolful":[598366,470089,264525,722617],"rolindr":[672041],"rolbas":[766308],"rolmodh":[773184],"roltap":[786064,16439],"rolek":[985177],"rolmod":[1118219,138594],"rolan":[1501041],"rolsad":[1868350],"rolkas":[1934569]};

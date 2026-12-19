@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:det"]={"detoyan":[4425,595286,700398,770366,101],"det":[13291],"detendr":[520442],"detoki":[737088]};

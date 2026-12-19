@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uks"]={"uksor":[289970,4,117506],"uksomoni":[1949903]};

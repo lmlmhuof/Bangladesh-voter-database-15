@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upt"]={"uptom":[3005842,482264],"upton":[3081342,32,127088]};
